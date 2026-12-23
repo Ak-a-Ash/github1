@@ -1,0 +1,8 @@
+Vendor: Northstar Office Supplies
+Invoice Number: INV-2026-1042
+Invoice Date: 2026-12-10
+Currency: INR
+Category: Office Supplies
+Subtotal: 12500.00
+Tax: 2250.00
+Total: 14750.00
