@@ -1,0 +1,11 @@
+deal_id,company,owner,stage,deal_value,stage_probability,next_action_date,status
+D001,Northstar Retail,Asha,Discovery,120000,0.15,2026-12-20,Open
+D002,CloudWorks,Ravi,Proposal,250000,0.55,2026-12-24,Open
+D003,GreenCart,Asha,Negotiation,180000,0.75,2026-12-18,Open
+D004,MetroFin,Dev,Qualification,90000,0.10,2026-12-29,Open
+D005,PixelHealth,Ravi,Closed Won,140000,1.00,2026-12-15,Won
+D006,UrbanNest,Dev,Closed Lost,80000,0.00,2026-12-10,Lost
+D007,BluePeak,Asha,Proposal,210000,0.55,2026-12-19,Open
+D008,SwiftShip,Ravi,Discovery,160000,0.15,2026-12-27,Open
+D009,FinLoop,Dev,Negotiation,300000,0.75,2026-12-22,Open
+D010,FreshMart,Asha,Closed Won,110000,1.00,2026-12-12,Won
