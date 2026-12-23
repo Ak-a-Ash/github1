@@ -31,6 +31,26 @@ An interactive dashboard for sample accounts-payable data, with invoice value/co
 - **Project:** [Explore dashboard & setup](./finance-operations-kpi-dashboard)
 - **Status:** Demo dashboard with illustrative data and simplified KPI definitions.
 
+## Additional Projects for Business & Product Roles
+
+### 🛍️ E-commerce Product Analytics
+SQL case study using event data to analyze user funnel conversion, channel revenue, average order value, and repeat purchasing.
+- **Stack:** SQL · CSV · Excel/Power BI-ready data
+- **Project:** [Queries, dataset & business questions](./ecommerce-product-analytics)
+- **Status:** Fictional practice dataset; simplified event and cohort definitions.
+
+### 📈 Sales Pipeline Analysis
+Python/pandas tool summarizing open pipeline, weighted deal value, stage distribution, overdue follow-ups, and closed-deal win rate.
+- **Stack:** Python · pandas · CSV
+- **Project:** [Code, sample CRM pipeline & setup](./sales-pipeline-analysis)
+- **Status:** Illustrative probabilities and synthetic data; not a reliable forecast without calibration.
+
+### 💬 Customer Feedback Insights
+Rule-based feedback tagging and theme summary to help product teams organize user feedback and spot recurring issues.
+- **Stack:** Python · pandas · CSV
+- **Project:** [Code, feedback sample & setup](./customer-feedback-insights)
+- **Status:** Transparent keyword tagging demo, not trained sentiment analysis; manual review required.
+
 ## How I Approach Projects
 1. Identify the workflow or decision the tool should support.
 2. Make inputs, outputs, and validation rules explicit.
