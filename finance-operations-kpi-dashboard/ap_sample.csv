@@ -1,0 +1,11 @@
+invoice_id,vendor,amount,status,days_to_pay,category
+AP-001,Northstar Supplies,12500,Paid,5,Office
+AP-002,Metro Cloud,8400,Pending,,Software
+AP-003,Bluebird Travel,6200,Paid,8,Travel
+AP-004,Office Hub,3100,Pending,,Office
+AP-005,Acme Services,9000,Paid,3,Services
+AP-006,Metro Cloud,14500,Paid,12,Software
+AP-007,Northstar Supplies,4200,Pending,,Office
+AP-008,Bluebird Travel,7600,Paid,6,Travel
+AP-009,Acme Services,5100,Pending,,Services
+AP-010,Office Hub,2200,Paid,4,Office
