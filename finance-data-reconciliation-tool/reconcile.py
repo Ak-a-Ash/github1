@@ -8,10 +8,18 @@ payments = pd.read_csv(BASE / 'payments.csv')
 merged = invoices.merge(payments, on='invoice_id', how='outer', suffixes=('_invoice', '_payment'), indicator=True)
 
 def classify(row):
-    if row['_merge'] == 'left_only': return 'Invoice without payment record'
-    if row['_merge'] == 'right_only': return 'Payment without invoice record'
-    if row['currency_invoice'] != row['currency_payment']: return 'Currency mismatch'
-    if abs(row['invoice_amount'] - row['payment_amount']) > 0.01: return 'Amount mismatch'
+    if row['_merge'] == 'left_only':
+        return 'Invoice without payment record'
+    if row['_merge'] == 'right_only':
+        return 'Payment without invoice record'
+    if pd.isna(row['invoice_amount']) or pd.isna(row['payment_amount']):
+        return 'Missing amount; review'
+    if pd.isna(row['currency_invoice']) or pd.isna(row['currency_payment']):
+        return 'Missing currency; review'
+    if row['currency_invoice'] != row['currency_payment']:
+        return 'Currency mismatch'
+    if abs(row['invoice_amount'] - row['payment_amount']) > 0.01:
+        return 'Amount mismatch'
     return 'Matched'
 
 merged['reconciliation_status'] = merged.apply(classify, axis=1)
