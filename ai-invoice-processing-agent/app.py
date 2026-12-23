@@ -23,7 +23,7 @@ def field(text, label):
     return match.group(1).strip() if match else None
 
 def amount(text, label):
-    match = re.search(rf'(?im)^\\s*{re.escape(label)}\\s*[:=]\\s*([\\d,]+(?:\\.\\d{{1,2}})?)', text)
+    match = re.search(rf'(?im)^\\s*{re.escape(label)}\\s*[:=]\\s*(-?[\\d,]+(?:\\.\\d{{1,2}})?)', text)
     return float(match.group(1).replace(',', '')) if match else None
 
 def categorize(text):
