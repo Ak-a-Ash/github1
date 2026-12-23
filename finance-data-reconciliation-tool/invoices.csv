@@ -1,0 +1,6 @@
+invoice_id,vendor,invoice_amount,currency,invoice_date
+INV-1001,Northstar Supplies,12500,INR,2026-12-01
+INV-1002,Metro Cloud,8400,INR,2026-12-02
+INV-1003,Bluebird Travel,6200,INR,2026-12-03
+INV-1004,Office Hub,3100,INR,2026-12-04
+INV-1005,Acme Services,9000,INR,2026-12-05
