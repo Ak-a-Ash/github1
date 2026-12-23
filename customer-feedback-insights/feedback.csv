@@ -1,0 +1,13 @@
+feedback_id,product_area,rating,feedback_text
+F001,Checkout,2,Checkout is slow and payment keeps failing
+F002,Mobile App,4,App is easy to use and navigation is clear
+F003,Support,2,Support team took too long to respond
+F004,Subscription,3,Price feels high for the features
+F005,Dashboard,1,Dashboard crashes and shows a bug
+F006,Checkout,5,Payment was fast and smooth
+F007,Mobile App,2,Hard to find settings and the interface is confusing
+F008,Support,5,Helpful support resolved my issue quickly
+F009,Dashboard,3,Reports load slowly sometimes
+F010,Subscription,4,Good value and useful features
+F011,Checkout,1,Payment failed twice and checkout is frustrating
+F012,Mobile App,4,Simple layout and easy onboarding
